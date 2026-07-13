@@ -4,81 +4,67 @@
 
 * Style: Takes inspiration from Czech Pilsner and Czech Premium Pale Lager
 * Batch size: 18–20 L
-* OG: 1.048–1.050
-* FG: 1.009–1.012
+* OG: ~1.055
+* FG: ~1.014
+* IBU: ~40
 
 ## Grain Bill
 
 * 4.2 kg Bohemian/Pilsner malt
-* 150 g CaraPils (in future test with CaraHell)
+* 150 g Carahell
 
-## Water
-
-Very very soft water from a swedish well.
-
-Add to the full brewing water:
-
-* 2.3 ml of 36% Calcium Chloride (CaCl₂·2H₂O) solution.
-* 0.5 ml 80% lactic acid solution
+Double crushed for BIAB.
 
 ## Mash (Single Infusion)
 
 * BIAB Mash
-* Mash with 18 L of water
-* Mash at **68°C for 60 minutes**
+* Mash with 23 L of water
+* Mash at **67°C for 60 minutes**
 * Mash out at **78°C for 10 minutes**
-* Remove the BIAB bag and allow it to drain.
-
-## Boil
-
-Boil for **80~90 minutes** vigorously. Set a timer for 80 minutes. Add first set of hops to hop bag after about 20 min.
-
-### Hop Schedule (Saaz, ~3–4% AA)
-
-* 45 g @ 60 min. When 60 minutes remain, add the bittering hops.
-* 20 g @ 30 min. At 30 minutes remaining, add the second addition.
-* 20 g @ 10 min. At 10 minutes remaining, add the third addition.
-* 15 g at 80°C for 10–15 min (I don't have a whirlpool so I just let it sit after stiring)
-
-Total: **100 g Saaz**
-
-## Post Boil, Water & Cooling
-
-After boil about 13 litres should remain, add 5 litres of water or enough to result in 18 L. Cool to 20°C.
-
-### OG
-
-Messure OG. Add water until OG is at 1.048~1.050. The total batch size should ideally be around 18 to 20 litres.
+* Remove the BIAB bag and allowed to drain. Squeeze and transfer to bucket, add hot water to bucket (sparge).
 
 ### pH
 
 * Check the pH of the mash
-* Add increments of 0.5 ml 80% Lactic Acid solution until 5.2~5.4 pH
+* Add increments of 80% Lactic Acid solution until 5.2~5.4 pH
+
+## Boil
+
+Boil for **70 minutes**.
+
+### Hop Schedule (Saaz, 2.8% AA)
+
+* 80 g @ 60 min.
+* 25 g @ 10 min.
+* 15 g 80°C whirlpool.
+
+
+## Post Boil, Water & Cooling
+
+
+
+* Messure OG.  
+Add water until OG is at about 1.055. The total batch size should ideally be around 18 to 20 litres.
+* Cooling and pitching.  
+Cool to 16°C and pitch yeast after aerating.
 
 ## Fermentation
 
-Yeast:
+### Yeast:
 
-* Fermolager W (this is the one I will use). 2x 11.5 gram packets
+* WLP802 Czech Budejovice Lager
 
-Future yeasts to test:
-- WLP802 Czech Budejovice Lager
-- Wyeast 2001 Pilsner Urquell
-- Saflager W-34/70
+### Ferment
 
-Ferment at:
+* Pressure ferment at 20~22°C and 15 psi
 
-* Begin at low pressure for the first 12-24 hours
-* Then raise pressure to 10~15 psi
-* Pressure ferment at 20~22°C until fermentation stops and FG reads 1.009~1.012
-* No diacetyl rest
-* Cold crash
+### Clearing
 
-## Lagering
-
-* Transfer to oxebar (or corny keg)
+Add gelatin to a keg if transfering or to the fermenter and let clear before bottling.
 
 ## Notes
 
-* Oxygenate the wort well before pitching.
-* Avoid oxygen exposure after fermentation.
+* Oxygenate the wort very well before pitching. Pressure fermenting causes more CO<sub>2</sub> build up. 
+* Avoid oxygen exposure during and after fermentation. I use closed transfer to a CO<sub>2</sub> purged keg
+* I added 3 ml of 36% Calcium Chloride (CaCl₂·2H₂O) solution to my mash water.
+* I needed 0.75 ml 80% lactic acid solution to lower the pH.
